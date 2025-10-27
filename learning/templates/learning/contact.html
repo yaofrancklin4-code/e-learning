@@ -1,0 +1,91 @@
+{% extends 'learning/base.html' %} {% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-8">
+    <div class="card">
+      <div class="card-header">
+        <h1 class="text-center mb-0">Contactez-Nous</h1>
+      </div>
+      <div class="card-body">
+        <div class="row">
+          <div class="col-md-6">
+            <h3>Informations de Contact</h3>
+            <div class="mb-3">
+              <h5><i class="fas fa-map-marker-alt"></i> Adresse</h5>
+              <p>
+                ESATIC<br />
+                École Supérieure Africaine des TIC<br />
+                Dakar, Sénégal
+              </p>
+            </div>
+            <div class="mb-3">
+              <h5><i class="fas fa-envelope"></i> Email</h5>
+              <p>contact@esatic.sn</p>
+            </div>
+            <div class="mb-3">
+              <h5><i class="fas fa-phone"></i> Téléphone</h5>
+              <p>+221 05-01-70-78-87</p>
+            </div>
+            <div class="mb-3">
+              <h5><i class="fas fa-clock"></i> Heures d'Ouverture</h5>
+              <p>
+                Lundi - Vendredi : 8h00 - 18h00<br />
+                Samedi : 9h00 - 12h00
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <h3>Envoyez-nous un Message</h3>
+            <form>
+              <div class="mb-3">
+                <label for="name" class="form-label">Nom complet</label>
+                <input type="text" class="form-control" id="name" required />
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required />
+              </div>
+              <div class="mb-3">
+                <label for="subject" class="form-label">Sujet</label>
+                <input type="text" class="form-control" id="subject" required />
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea
+                  class="form-control"
+                  id="message"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                Envoyer le Message
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <hr />
+
+        <div class="text-center">
+          <h3>Suivez-Nous</h3>
+          <p>Restez connecté avec nous sur les réseaux sociaux</p>
+          <div class="social-links">
+            <a href="#" class="btn btn-outline-primary me-2"
+              ><i class="fab fa-facebook-f"></i> Facebook</a
+            >
+            <a href="#" class="btn btn-outline-primary me-2"
+              ><i class="fab fa-twitter"></i> Twitter</a
+            >
+            <a href="#" class="btn btn-outline-primary me-2"
+              ><i class="fab fa-linkedin-in"></i> LinkedIn</a
+            >
+            <a href="#" class="btn btn-outline-primary"
+              ><i class="fab fa-instagram"></i> Instagram</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

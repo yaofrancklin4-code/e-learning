@@ -1,0 +1,36 @@
+{% extends 'learning/base.html' %} {% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-8 text-center">
+    <h1 class="display-4">Mes Cours</h1>
+    <p class="lead">
+      Cours disponibles pour votre niveau : {{
+      user.userprofile.get_level_display }}
+    </p>
+  </div>
+</div>
+
+<div class="row mt-4">
+  {% for course in courses %}
+  <div class="col-md-4 mb-4">
+    <div class="card h-100">
+      <div class="card-body">
+        <h5 class="card-title">{{ course.title }}</h5>
+        <p class="card-text">{{ course.description }}</p>
+        <p>
+          <span class="badge" style="background-color: orangered"
+            >{{ course.get_level_display }}</span
+          >
+        </p>
+        <a href="{% url 'course_detail' course.id %}" class="btn btn-primary"
+          >Voir le cours</a
+        >
+      </div>
+    </div>
+  </div>
+  {% empty %}
+  <div class="col-12 text-center">
+    <p class="lead">Aucun cours disponible pour votre niveau actuellement.</p>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,282 @@
+[
+    {
+        "model": "learning.course",
+        "pk": 1,
+        "fields": {
+            "title": "Les Bases de l'Anglais",
+            "description": "Apprenez les fondamentaux de l'anglais : grammaire de base, vocabulaire essentiel et expressions courantes.",
+            "level": "BEGINNER",
+            "created_at": "2025-10-27T10:00:00Z"
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 1,
+        "fields": {
+            "course": 1,
+            "title": "Les Verbes Être et Avoir",
+            "content": "Dans cette leçon, nous allons apprendre les verbes essentiels 'to be' (être) et 'to have' (avoir).\n\nTo Be (Être):\nI am - Je suis\nYou are - Tu es/Vous êtes\nHe/She/It is - Il/Elle est\nWe are - Nous sommes\nYou are - Vous êtes\nThey are - Ils/Elles sont\n\nTo Have (Avoir):\nI have - J'ai\nYou have - Tu as/Vous avez\nHe/She/It has - Il/Elle a\nWe have - Nous avons\nYou have - Vous avez\nThey have - Ils/Elles ont",
+            "order": 1
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 2,
+        "fields": {
+            "course": 1,
+            "title": "Le Présent Simple",
+            "content": "Le présent simple est utilisé pour :\n1. Les faits généraux\n2. Les habitudes\n3. Les vérités permanentes\n\nFormation :\n- Pour 'I, you, we, they' : verbe base\n- Pour 'he, she, it' : verbe + s\n\nExemples :\nI work - Je travaille\nShe works - Elle travaille\nThey study - Ils étudient\nHe studies - Il étudie",
+            "order": 2
+        }
+    },
+    {
+        "model": "learning.course",
+        "pk": 2,
+        "fields": {
+            "title": "Conversation Courante",
+            "description": "Apprenez à tenir des conversations de la vie quotidienne en anglais avec confiance.",
+            "level": "INTERMEDIATE",
+            "created_at": "2025-10-27T10:30:00Z"
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 3,
+        "fields": {
+            "course": 2,
+            "title": "Se Présenter",
+            "content": "Apprenez à vous présenter en anglais :\n\n1. Salutations :\n- Hi! / Hello! - Salut ! / Bonjour !\n- Good morning/afternoon/evening - Bonjour/Bonsoir\n\n2. Nom et origine :\n- My name is... - Je m'appelle...\n- I'm from... - Je viens de...\n- I live in... - J'habite à...\n\n3. Profession et études :\n- I work as a... - Je travaille comme...\n- I'm studying... - J'étudie...\n\nExercice : Préparez une présentation de vous-même en utilisant ces phrases.",
+            "order": 1
+        }
+    },
+    {
+        "model": "learning.course",
+        "pk": 3,
+        "fields": {
+            "title": "Anglais Professionnel",
+            "description": "Maîtrisez l'anglais des affaires et des situations professionnelles avancées.",
+            "level": "ADVANCED",
+            "created_at": "2025-10-27T11:00:00Z"
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 4,
+        "fields": {
+            "course": 3,
+            "title": "Réunions et Présentations",
+            "content": "Apprenez le vocabulaire et les expressions pour les réunions d'affaires :\n\n1. Ouverture de réunion :\n- Let's get started - Commençons\n- The purpose of this meeting is... - Le but de cette réunion est...\n\n2. Présentations :\n- I'd like to present... - J'aimerais présenter...\n- As you can see... - Comme vous pouvez le voir...\n\n3. Discussion :\n- In my opinion... - À mon avis...\n- I agree/disagree because... - Je suis d'accord/pas d'accord parce que...\n\nExercice : Préparez une présentation courte sur un sujet professionnel.",
+            "order": 1
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 5,
+        "fields": {
+            "course": 3,
+            "title": "Emails Professionnels",
+            "content": "Rédigez des emails professionnels en anglais :\n\nStructure d'un email :\n1. Sujet (Subject) : clair et concis\n2. Salutation : Dear Mr/Ms [Name],\n3. Introduction : Expliquez le but\n4. Corps : Détails principaux\n5. Conclusion : Actions attendues\n6. Signature : Best regards,\n\nExemples :\n- I am writing to... - Je vous écris pour...\n- Please find attached... - Veuillez trouver ci-joint...\n- I look forward to... - J'attends avec impatience...",
+            "order": 2
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 6,
+        "fields": {
+            "course": 3,
+            "title": "Téléphone d'Affaires",
+            "content": "Maîtrisez les conversations téléphoniques professionnelles :\n\n1. Se présenter :\n- This is [Name] from [Company] - C'est [Name] de [Company]\n- May I speak to [Name]? - Puis-je parler à [Name]?\n\n2. Laisser un message :\n- Could you ask him/her to call me back? - Pourriez-vous lui demander de me rappeler?\n- My number is... - Mon numéro est...\n\n3. Prendre congé :\n- Thank you for your time - Merci pour votre temps\n- I'll call back later - Je rappellerai plus tard",
+            "order": 3
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 7,
+        "fields": {
+            "course": 1,
+            "title": "Les Salutations",
+            "content": "Apprenez les salutations de base en anglais :\n\nSalutations formelles :\n- Good morning - Bonjour (matin)\n- Good afternoon - Bonjour (après-midi)\n- Good evening - Bonsoir\n- Hello/Hi - Salut\n- How are you? - Comment allez-vous?\n- I'm fine, thank you - Je vais bien, merci\n\nSalutations informelles :\n- Hey! - Salut!\n- What's up? - Quoi de neuf?\n- Not much - Pas grand-chose",
+            "order": 3
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 8,
+        "fields": {
+            "course": 1,
+            "title": "Les Nombres",
+            "content": "Apprenez à compter en anglais :\n\nNombres de 1 à 10 :\n1 - One\n2 - Two\n3 - Three\n4 - Four\n5 - Five\n6 - Six\n7 - Seven\n8 - Eight\n9 - Nine\n10 - Ten\n\nNombres de 11 à 20 :\n11 - Eleven\n12 - Twelve\n13 - Thirteen\n14 - Fourteen\n15 - Fifteen\n16 - Sixteen\n17 - Seventeen\n18 - Eighteen\n19 - Nineteen\n20 - Twenty",
+            "order": 4
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 9,
+        "fields": {
+            "course": 2,
+            "title": "Au Restaurant",
+            "content": "Commandez au restaurant en anglais :\n\nAu serveur :\n- Can I see the menu? - Puis-je voir le menu?\n- What's today's special? - Quel est le plat du jour?\n- I'll have the... - Je prendrai le/la...\n\nPendant le repas :\n- Could I have some water? - Puis-je avoir de l'eau?\n- The bill, please - L'addition, s'il vous plaît\n- It was delicious - C'était délicieux\n\nExercice : Imaginez que vous êtes au restaurant et commandez un repas complet.",
+            "order": 2
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 10,
+        "fields": {
+            "course": 2,
+            "title": "Les Voyages",
+            "content": "Parlez de voyages en anglais :\n\nÀ l'aéroport :\n- Where is the check-in desk? - Où est le comptoir d'enregistrement?\n- What time does the flight leave? - À quelle heure part le vol?\n- My luggage is missing - Mes bagages ont disparu\n\nEn voyage :\n- How do I get to...? - Comment aller à...?\n- How much does it cost? - Combien ça coûte?\n- Can you recommend a hotel? - Pouvez-vous recommander un hôtel?\n\nExercice : Planifiez un voyage imaginaire et décrivez-le.",
+            "order": 3
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 11,
+        "fields": {
+            "course": 1,
+            "title": "Les Couleurs et les Formes",
+            "content": "Apprenez les couleurs et les formes en anglais :\n\nCouleurs de base :\n- Red - Rouge\n- Blue - Bleu\n- Green - Vert\n- Yellow - Jaune\n- Black - Noir\n- White - Blanc\n- Orange - Orange\n- Purple - Violet\n\nFormes :\n- Circle - Cercle\n- Square - Carré\n- Triangle - Triangle\n- Rectangle - Rectangle\n- Star - Étoile\n\nExercice : Décrivez les objets autour de vous en utilisant les couleurs et formes.",
+            "order": 5
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 12,
+        "fields": {
+            "course": 1,
+            "title": "La Famille",
+            "content": "Parlez de votre famille en anglais :\n\nMembres de la famille :\n- Mother/Mom - Mère/Maman\n- Father/Dad - Père/Papa\n- Brother - Frère\n- Sister - Sœur\n- Grandmother - Grand-mère\n- Grandfather - Grand-père\n- Aunt - Tante\n- Uncle - Oncle\n\nExpressions :\n- My family is... - Ma famille est...\n- I have... brothers/sisters - J'ai... frères/sœurs\n- My mother's name is... - Ma mère s'appelle...\n\nExercice : Présentez votre famille en anglais.",
+            "order": 6
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 13,
+        "fields": {
+            "course": 2,
+            "title": "Les Emotions",
+            "content": "Exprimez vos émotions en anglais :\n\nÉmotions positives :\n- Happy - Heureux\n- Excited - Excité\n- Proud - Fier\n- Relaxed - Détendu\n- Grateful - Reconnaissant\n\nÉmotions négatives :\n- Sad - Triste\n- Angry - En colère\n- Worried - Inquiet\n- Tired - Fatigué\n- Nervous - Nerveux\n\nExpressions :\n- I feel... - Je me sens...\n- I'm so happy that... - Je suis si heureux que...\n- I'm worried about... - Je m'inquiète pour...\n\nExercice : Décrivez comment vous vous sentez aujourd'hui.",
+            "order": 4
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 14,
+        "fields": {
+            "course": 2,
+            "title": "Les Passe-temps",
+            "content": "Parlez de vos loisirs en anglais :\n\nActivités courantes :\n- Reading - Lire\n- Watching TV - Regarder la TV\n- Playing sports - Faire du sport\n- Listening to music - Écouter de la musique\n- Cooking - Cuisiner\n- Gardening - Jardiner\n\nExpressions :\n- I like to... - J'aime...\n- My favorite hobby is... - Mon passe-temps préféré est...\n- In my free time, I... - Pendant mon temps libre, je...\n- I enjoy... - J'apprécie...\n\nExercice : Décrivez vos passe-temps préférés.",
+            "order": 5
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 15,
+        "fields": {
+            "course": 3,
+            "title": "Les Négociations",
+            "content": "Maîtrisez l'art de la négociation en anglais :\n\nExpressions clés :\n- Let's discuss the terms - Discutons des conditions\n- I can offer you... - Je peux vous offrir...\n- That's not acceptable - Ce n'est pas acceptable\n- Can we find a compromise? - Pouvons-nous trouver un compromis?\n- I agree to... - Je suis d'accord pour...\n\nTechniques :\n1. Préparer ses arguments\n2. Écouter l'autre partie\n3. Faire des concessions\n4. Conclure l'accord\n\nExercice : Simulez une négociation commerciale.",
+            "order": 4
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 16,
+        "fields": {
+            "course": 3,
+            "title": "Les Présentations Orales",
+            "content": "Préparez et donnez des présentations efficaces :\n\nStructure d'une présentation :\n1. Introduction - Présentez-vous et le sujet\n2. Corps - Développez vos points principaux\n3. Conclusion - Résumez et concluez\n\nExpressions utiles :\n- Today, I'm going to talk about... - Aujourd'hui, je vais parler de...\n- Let me give you an overview - Laissez-moi vous donner un aperçu\n- In conclusion... - En conclusion...\n- Thank you for your attention - Merci pour votre attention\n\nConseils : Parlez lentement, utilisez des pauses, maintenez le contact visuel.",
+            "order": 5
+        }
+    },
+    {
+        "model": "learning.course",
+        "pk": 4,
+        "fields": {
+            "title": "Grammaire Avancée",
+            "description": "Maîtrisez les structures grammaticales complexes de l'anglais pour une communication précise et sophistiquée.",
+            "level": "ADVANCED",
+            "created_at": "2025-10-27T12:00:00Z"
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 17,
+        "fields": {
+            "course": 4,
+            "title": "Les Temps Conditionnels",
+            "content": "Apprenez les conditionnelles en anglais :\n\n1. Conditionnel zéro (faits généraux) :\nIf + present simple, present simple\nIf it rains, the ground gets wet.\n\n2. Conditionnel premier (futur possible) :\nIf + present simple, will + infinitive\nIf it rains tomorrow, I'll stay at home.\n\n3. Conditionnel deuxième (hypothétique présent) :\nIf + past simple, would + infinitive\nIf I had money, I would buy a car.\n\n4. Conditionnel troisième (hypothétique passé) :\nIf + past perfect, would have + past participle\nIf I had studied harder, I would have passed the exam.",
+            "order": 1
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 18,
+        "fields": {
+            "course": 4,
+            "title": "Les Subjonctifs",
+            "content": "Le subjonctif exprime des souhaits, des doutes, des émotions :\n\nFormes :\n- Be : I insist that he be on time\n- Were : If I were you... (même pour I)\n- Have : I wish I had more time\n\nExpressions courantes :\n- I suggest that... - Je suggère que...\n- It's important that... - Il est important que...\n- I wish... - J'aimerais que...\n\nExercice : Transformez ces phrases au subjonctif.",
+            "order": 2
+        }
+    },
+    {
+        "model": "learning.course",
+        "pk": 5,
+        "fields": {
+            "title": "Vocabulaire Professionnel",
+            "description": "Enrichissez votre vocabulaire spécialisé pour exceller dans votre carrière professionnelle.",
+            "level": "INTERMEDIATE",
+            "created_at": "2025-10-27T12:30:00Z"
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 19,
+        "fields": {
+            "course": 5,
+            "title": "Termes d'Affaires",
+            "content": "Vocabulaire essentiel pour le monde des affaires :\n\nEntreprise :\n- CEO (Chief Executive Officer) - PDG\n- Board of directors - Conseil d'administration\n- Shareholders - Actionnaires\n- Revenue - Chiffre d'affaires\n- Profit margin - Marge bénéficiaire\n\nRéunions :\n- Agenda - Ordre du jour\n- Minutes - Compte-rendu\n- Deadline - Date limite\n- Brainstorming - Remue-méninges\n- Follow-up - Suivi\n\nExercice : Utilisez ces termes dans des phrases.",
+            "order": 1
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 20,
+        "fields": {
+            "course": 5,
+            "title": "Vocabulaire Technique",
+            "content": "Termes techniques courants :\n\nInformatique :\n- Software - Logiciel\n- Hardware - Matériel\n- Database - Base de données\n- Algorithm - Algorithme\n- Interface - Interface\n\nMédecine :\n- Diagnosis - Diagnostic\n- Treatment - Traitement\n- Symptoms - Symptômes\n- Prescription - Ordonnance\n- Surgery - Chirurgie\n\nExercice : Expliquez ces termes en français.",
+            "order": 2
+        }
+    },
+    {
+        "model": "learning.course",
+        "pk": 6,
+        "fields": {
+            "title": "Anglais des Médias",
+            "description": "Comprenez et analysez les médias anglophones : journaux, télévision, internet.",
+            "level": "ADVANCED",
+            "created_at": "2025-10-27T13:00:00Z"
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 21,
+        "fields": {
+            "course": 6,
+            "title": "Analyser un Article de Presse",
+            "content": "Techniques pour analyser les articles de presse :\n\nStructure :\n- Headline - Titre\n- Byline - Signature\n- Lead - Chapô\n- Body - Corps de l'article\n- Quotes - Citations\n\nTypes d'articles :\n- News report - Article d'information\n- Feature article - Article de fond\n- Editorial - Éditorial\n- Opinion piece - Tribune\n\nVocabulaire :\n- According to... - Selon...\n- Sources claim that... - Les sources affirment que...\n- Experts warn that... - Les experts avertissent que...",
+            "order": 1
+        }
+    },
+    {
+        "model": "learning.lesson",
+        "pk": 22,
+        "fields": {
+            "course": 6,
+            "title": "Les Médias Sociaux",
+            "content": "Langage des réseaux sociaux :\n\nTwitter :\n- Tweet - Tweet\n- Retweet - Retweeter\n- Hashtag - Hashtag\n- Thread - Fil de discussion\n\nFacebook :\n- Post - Publication\n- Like - J'aime\n- Share - Partager\n- Comment - Commentaire\n\nExpressions :\n- Breaking news - Dernière minute\n- Viral - Qui fait le buzz\n- Trending - Tendances\n- Fake news - Fausse information\n\nExercice : Analysez un post sur les réseaux sociaux.",
+            "order": 2
+        }
+    }
+]

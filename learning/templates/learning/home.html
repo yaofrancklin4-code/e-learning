@@ -1,0 +1,209 @@
+{% extends 'learning/base.html' %} {% block content %}
+<div class="hero-section bg-light py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <h1 class="display-4 fw-bold text-primary">
+          Bienvenue sur ESATIC E-LEARNING
+        </h1>
+        <p class="lead fs-5">
+          Votre plateforme d'apprentissage de l'anglais avec des cours
+          personnalisés selon votre niveau.
+        </p>
+        <p class="mb-4">
+          Apprenez l'anglais de manière interactive et efficace, où que vous
+          soyez.
+        </p>
+        <div class="d-flex gap-3">
+          <a href="#register" class="btn btn-primary btn-lg"
+            >Commencer Maintenant</a
+          >
+          <a href="{% url 'about' %}" class="btn btn-outline-primary btn-lg"
+            >En Savoir Plus</a
+          >
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <img
+          src="https://static.vecteezy.com/system/resources/previews/010/218/048/non_2x/brown-wooden-board-for-background-free-photo.jpg"
+          alt="Learning illustration"
+          class="img-fluid rounded shadow"
+        />
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="features-section py-5">
+  <div class="container">
+    <div class="row text-center mb-5">
+      <div class="col-12">
+        <h2 class="display-5 fw-bold">Pourquoi Choisir Notre Plateforme ?</h2>
+        <p class="lead">Une expérience d'apprentissage moderne et efficace</p>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body text-center">
+            <div class="feature-icon mb-3">
+              <i class="fas fa-user-graduate fa-3x text-primary"></i>
+            </div>
+            <h5 class="card-title">Apprentissage Personnalisé</h5>
+            <p class="card-text">
+              Des cours adaptés à votre niveau : débutant, intermédiaire ou
+              avancé.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body text-center">
+            <div class="feature-icon mb-3">
+              <i class="fas fa-clock fa-3x text-primary"></i>
+            </div>
+            <h5 class="card-title">Flexible</h5>
+            <p class="card-text">
+              Apprenez à votre rythme, où et quand vous voulez.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body text-center">
+            <div class="feature-icon mb-3">
+              <i class="fas fa-trophy fa-3x text-primary"></i>
+            </div>
+            <h5 class="card-title">Contenu de Qualité</h5>
+            <p class="card-text">
+              Leçons structurées et exercices pratiques pour progresser
+              rapidement.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="courses-preview py-5 bg-light">
+  <div class="container">
+    <div class="row text-center mb-5">
+      <div class="col-12">
+        <h2 class="display-5 fw-bold">Nos Cours</h2>
+        <p class="lead">Découvrez notre offre de formation</p>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm course-card">
+          <div class="card-body">
+            <div class="text-center mb-3">
+              <span class="badge bg-success fs-6">Débutant</span>
+            </div>
+            <h5 class="card-title">Les Bases de l'Anglais</h5>
+            <p class="card-text">
+              Apprenez les fondamentaux : grammaire, vocabulaire et expressions
+              essentielles.
+            </p>
+            <ul class="list-unstyled small">
+              <li>✓ Verbes être et avoir</li>
+              <li>✓ Présent simple</li>
+              <li>✓ Salutations et nombres</li>
+              <li>✓ Couleurs et formes</li>
+              <li>✓ La famille</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm course-card">
+          <div class="card-body">
+            <div class="text-center mb-3">
+              <span class="badge bg-warning fs-6">Intermédiaire</span>
+            </div>
+            <h5 class="card-title">Conversation Courante</h5>
+            <p class="card-text">
+              Développez vos compétences en conversation et compréhension orale.
+            </p>
+            <ul class="list-unstyled small">
+              <li>✓ Se présenter</li>
+              <li>✓ Au restaurant</li>
+              <li>✓ Les voyages</li>
+              <li>✓ Les émotions</li>
+              <li>✓ Les passe-temps</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm course-card">
+          <div class="card-body">
+            <div class="text-center mb-3">
+              <span class="badge bg-danger fs-6">Avancé</span>
+            </div>
+            <h5 class="card-title">Anglais Professionnel</h5>
+            <p class="card-text">
+              Maîtrisez l'anglais des affaires et situations professionnelles.
+            </p>
+            <ul class="list-unstyled small">
+              <li>✓ Réunions et présentations</li>
+              <li>✓ Emails professionnels</li>
+              <li>✓ Téléphone d'affaires</li>
+              <li>✓ Négociations</li>
+              <li>✓ Présentations orales</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="register" class="register-section py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <div class="card border-0 shadow">
+          <div class="card-header bg-primary text-white text-center">
+            <h2 class="mb-0">Commencez Votre Apprentissage</h2>
+          </div>
+          <div class="card-body p-4">
+            <div class="text-center mb-4">
+              <p class="lead">
+                Créez votre compte et accédez immédiatement à vos cours
+                personnalisés
+              </p>
+            </div>
+            <form method="post">
+              {% csrf_token %} {% for field in form %}
+              <div class="mb-3">
+                <label for="{{ field.id_for_label }}" class="form-label fw-bold"
+                  >{{ field.label }}</label
+                >
+                {{ field }} {% if field.errors %}
+                <div class="alert alert-danger mt-2">{{ field.errors }}</div>
+                {% endif %}
+              </div>
+              {% endfor %}
+              <div class="d-grid">
+                <button type="submit" class="btn btn-primary btn-lg">
+                  S'inscrire et Commencer
+                </button>
+              </div>
+            </form>
+            <div class="text-center mt-3">
+              <small class="text-muted"
+                >En vous inscrivant, vous acceptez nos conditions
+                d'utilisation.</small
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

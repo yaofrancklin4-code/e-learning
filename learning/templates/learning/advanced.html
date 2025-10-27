@@ -1,0 +1,67 @@
+{% extends 'learning/base.html' %} {% block content %}
+<div class="container-fluid bg-white py-5">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-12 text-center">
+        <h1 class="display-4 fw-bold text-primary mb-3">Cours Avancé</h1>
+        <p class="lead fs-4">
+          Maîtrisez l'anglais professionnel et académique avec nos cours de
+          niveau avancé
+        </p>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      {% for course in courses %}
+      <div class="col-lg-4 col-md-6">
+        <div class="card h-100 border-0 shadow-sm course-card">
+          <div class="card-body d-flex flex-column">
+            <div class="text-center mb-3">
+              <span class="badge bg-danger fs-6 px-3 py-2">Avancé</span>
+            </div>
+            <h5 class="card-title fw-bold mb-3">{{ course.title }}</h5>
+            <p class="card-text flex-grow-1">{{ course.description }}</p>
+            <div class="mt-3">
+              <a
+                href="{% url 'course_detail' course.id %}"
+                class="btn btn-primary w-100"
+              >
+                <i class="fas fa-play-circle me-2"></i>Commencer le Cours
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      {% empty %}
+      <div class="col-12 text-center">
+        <div class="card border-0 shadow-sm">
+          <div class="card-body py-5">
+            <i class="fas fa-graduation-cap fa-3x text-muted mb-3"></i>
+            <h4 class="text-muted">
+              Aucun cours avancé disponible pour le moment
+            </h4>
+            <p class="text-muted">
+              Revenez bientôt pour découvrir nos nouveaux cours !
+            </p>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+
+    <div class="row mt-5">
+      <div class="col-12 text-center">
+        <a
+          href="{% url 'intermediate' %}"
+          class="btn btn-outline-primary btn-lg me-3"
+        >
+          <i class="fas fa-arrow-left me-2"></i>Voir les Cours Intermédiaires
+        </a>
+        <a href="{% url 'home' %}" class="btn btn-primary btn-lg">
+          <i class="fas fa-home me-2"></i>Retour à l'Accueil
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
